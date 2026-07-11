@@ -1,5 +1,7 @@
 # Healthcare Operations Dashboard
 
+![Dashboard Preview](Healthcare%20Operations%20Dashboard.png)
+
 ## Project Overview
 This project is an interactive Power BI dashboard designed to analyze healthcare operations and provide actionable insights into patient demographics, hospital performance, admissions, insurance providers, medical conditions, revenue, and length of stay.
 
